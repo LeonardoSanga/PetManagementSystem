@@ -7,7 +7,7 @@ A aplicação web foi desenvolvida utilizando o Laravel, um dos frameworks PHP m
 
 ## Relatório de Vulnerabilidades
 Na disciplina de Segurança da Informação, desenvolvemos um relatório expondo algumas vulnerabilidades que encontramos no nosso sistema:
-https://github.com/LeonardoSanga/PetManagementSystem/blob/master/PetManagementSystem/pentest_reports/vulnerability_report.pdf
+[Relatório de Vulnerabilidades do Sistema](https://github.com/LeonardoSanga/PetManagementSystem/blob/master/PetManagementSystem/pentest_reports/vulnerability_report.pdf)
 
 ## Instruções para Rodar a Aplicação
 ### 1. Clonar o projeto
